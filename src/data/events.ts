@@ -173,6 +173,19 @@ const originalEvents: KEvent[] = [
     sourceUrl: "https://en.travie.com/news/articleView.html?idxno=746",
     verifiedAt: null,
   },
+  {
+    id: "hybe-holiday-house-seasons-greetings-popup-2026-12",
+    type: "popup",
+    title: "HOLIDAY HOUSE 2027 Season's Greetings Pop-up in Seoul (SEVENTEEN, TXT, ENHYPEN, &TEAM, TWS)",
+    groups: ["seventeen", "txt", "enhypen", "andteam", "tws"],
+    startDate: "2026-12-03",
+    endDate: "2026-12-13",
+    venue: "POP-UP ICONIC, B1 The Hyundai Seoul, Yeongdeungpo-gu",
+    area: "yeouido",
+    ticketing: { platform: "NAVER Booking (walk-in waitlist on site)", url: "https://booking.naver.com/booking/12/bizes/1789718", foreignerAccess: "unknown" },
+    sourceUrl: "https://weverse.io/txt/notice/41349",
+    verifiedAt: "2026-12-07",
+  },
 ];
 
 export const events: KEvent[] = [
