@@ -173,6 +173,19 @@ const originalEvents: KEvent[] = [
     sourceUrl: "https://en.travie.com/news/articleView.html?idxno=746",
     verifiedAt: null,
   },
+  {
+    id: "stray-kids-run-it-seoul-special-2027-01",
+    type: "concert",
+    title: "Stray Kids 'RUN IT SEOUL SPECIAL' (Gocheok Sky Dome)",
+    groups: ["stray-kids"],
+    startDate: "2027-01-01",
+    endDate: "2027-01-02",
+    venue: "Gocheok Sky Dome",
+    area: "guro",
+    ticketing: { platform: "Fan club presale, then general sale — check official notice", foreignerAccess: "fanclub" },
+    sourceUrl: "https://sports.khan.co.kr/en/article/202611250900007",
+    verifiedAt: "2026-12-14",
+  },
 ];
 
 export const events: KEvent[] = [
