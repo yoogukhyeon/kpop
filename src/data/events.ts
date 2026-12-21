@@ -173,6 +173,19 @@ const originalEvents: KEvent[] = [
     sourceUrl: "https://en.travie.com/news/articleView.html?idxno=746",
     verifiedAt: null,
   },
+  {
+    id: "ive-show-what-i-am-encore-2027-01",
+    type: "concert",
+    title: "IVE World Tour 'SHOW WHAT I AM' Seoul Encore",
+    groups: ["ive"],
+    startDate: "2027-01-29",
+    endDate: "2027-01-31",
+    venue: "KSPO Dome",
+    area: "songpa",
+    ticketing: { platform: "Melon Ticket (fan club presale Dec 16-17, general sale Dec 18)", foreignerAccess: "unknown" },
+    sourceUrl: "https://enews.imbc.com/News/ViewAmp/525509",
+    verifiedAt: null,
+  },
 ];
 
 export const events: KEvent[] = [
