@@ -173,6 +173,32 @@ const originalEvents: KEvent[] = [
     sourceUrl: "https://en.travie.com/news/articleView.html?idxno=746",
     verifiedAt: null,
   },
+  {
+    id: "stray-kids-run-it-seoul-special-2027-01",
+    type: "concert",
+    title: "Stray Kids World Tour 'RUN IT SEOUL SPECIAL'",
+    groups: ["stray-kids"],
+    startDate: "2027-01-01",
+    endDate: "2027-01-02",
+    venue: "Gocheok Sky Dome",
+    area: "guro",
+    ticketing: { platform: "NOL World", url: "https://nol.yanolja.com/ticket/products/26016788", foreignerAccess: "fanclub" },
+    sourceUrl: "https://sports.khan.co.kr/en/article/202611250900007",
+    verifiedAt: "2026-12-28",
+  },
+  {
+    id: "ive-show-what-i-am-encore-seoul-2027-01",
+    type: "concert",
+    title: "IVE World Tour 'Show What I Am' Encore in Seoul",
+    groups: ["ive"],
+    startDate: "2027-01-29",
+    endDate: "2027-01-31",
+    venue: "KSPO Dome",
+    area: "songpa",
+    ticketing: { platform: "Melon Ticket (check official notice)", foreignerAccess: "unknown" },
+    sourceUrl: "https://global.topstarnews.net/en/articleView.html?idxno=16282101",
+    verifiedAt: null,
+  },
 ];
 
 export const events: KEvent[] = [
